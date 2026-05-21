@@ -1,5 +1,5 @@
 
-export const CONTRACT_ADDRESS = "0xd9145CCE52D386f254917e481eB44e9943F39138";
+export const CONTRACT_ADDRESS = "0xF45cC46e0592D9D7D4f5eB6D563586F13a533d34";
 
 export const ABI = [
   // ── admin 
